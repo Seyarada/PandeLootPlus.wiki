@@ -279,7 +279,7 @@ Type Options:
 * STAR
 ```yml
 # Example use: Spawn firework on rare drop
-- diamond{firework=GREEN;power=2;flicker=true;trail=true;instant=false}
+- diamond{firework=GREEN <power=2;flicker=true;trail=true;instant=false>}
 ```
 
 ## Glow
