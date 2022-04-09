@@ -2,7 +2,7 @@ One of PandeLoot's main goal is to be able to have as much compatibility as poss
 
 # MythicMobs
 ### Using MythicMobs Mobs
-To use MythicMobs mobs, add the ``Reward`` key to the mythicmobs configuration. You may also use the ``ScoreHologram`` and ``ScoreMessage`` options
+To use MythicMobs mobs, add the ``Reward`` key to the mythicmobs configuration. You may also use the ``ScoreHologram`` and ``ScoreMessage`` options. If you want to add a container as a reward, you'll need to use `lt:LootTableName` for loottables and `lb:LootBagName` for lootbags.
 ```yml
 MyMythicMobsZombie:
   Health: 25
@@ -12,6 +12,8 @@ MyMythicMobsZombie:
     ScoreMessage: true
   Rewards:
   - stone
+  - lt:TestLootTable
+  - lb:CoolLootBags
 ```
 
 ### Using MythicMobs Items
