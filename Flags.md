@@ -187,9 +187,16 @@ Sends a toast (the small achievements you get at the top right) to the player
 ## Amount
 Sets the amount of the item
 ```yml
-# Both formats are valid
+# All formats are valid
 - diamond{a=5}
 - diamond 5
+- diamond 2to10
+```
+
+## Model
+Changes the custom model data of the item
+```yml
+- diamond{model=5}
 ```
 
 ## Prevent Pick Up
