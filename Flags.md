@@ -155,7 +155,7 @@ Using this causes the internal placeholder <player.pity>|<player.pity.id> to inc
 ## Sound
 Sends a sound to the player
 ```yml
-# Example use: Sebd a sound to the playing when they got a rare drop
+# Example use: Send a sound to the playing when they got a rare drop
 - diamond{sound=ui.toast.challenge_complete}
 ```
 
@@ -185,7 +185,7 @@ Sends a toast (the small achievements you get at the top right) to the player
 # Item Flags
 
 ## Amount
-Sets the amount of the item
+Sets the amount of the item. Also accepts ranges.
 ```yml
 # All formats are valid
 - diamond{a=5}
@@ -229,15 +229,15 @@ Gives the item directly to the player instead of dropping it to the ground
 
 # Entity Flags
 ## Beam Flag
-Creates a beam of particles above the item, like borderlands drops
+Creates a beam of particles above the item, like borderlands' drops
 ```yml
-# Example use: Make rare drops more noticiable
+# Example use: Make rare drops more noticeable
 # The value determines how high the beam is
 - diamond{beam=1;color=BLUE}
 ```
 
 ## Color Flag
-Sets the color of the item
+Sets the color of the item's glow and/or beam.
 | Special Values | Description |
 | ------- | ------------- |
 | RANDOM | Gives the item a random color |
@@ -290,14 +290,14 @@ Type Options:
 ```
 
 ## Glow
-If the entity should glow, you can specify the color with the Color option
+If the entity should glow, you can specify the color with the `Color` flag.
 ```yml
 # Example use: Make items for visible
 - diamond{glow=true;color=BLUE}
 ```
 
 ## Hologram
-Creates a hologram over the entity, in the case of it being a single line it will change the entity name so it won't affect perfomance
+Creates a hologram over the entity, in the case of it being a single line it will change the entity name so it won't affect performance
 
 The following special values only apply to item entities
 | Special Values | Description |
@@ -335,7 +335,7 @@ Determines which players can see and pick up the item
 
 # Condition Flags
 ## Chance
-The probability to drop this item, can accept math operation and placeholders
+The probability to drop this item, can accept math operation and placeholders. The result must be equal or less than 1.
 ```yml
 # Example use: 50% to drop an item
 - diamond 0.5
