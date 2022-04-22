@@ -139,21 +139,21 @@ Sends a message to the player
 ```
 
 ## Pity
-Using this causes the internal placeholder <player.pity>|<player.pity.id> to increase by the amount determined, with this you can make a drop which has a granted chance to drop after a certain number of tries
+Using this causes the internal placeholder <player.pity>|<player.pity.id> to increase by the amount determined, with this you can make a drop which has a granted chance to drop after a certain number of tries. You can create custom pity "categories" for different scenarios (For mining or hunting as an example) by specifying the ID.
 | Attribute | Default | Description |
 | ------- | ----- | ------------- |
 | id | Global | Specifies which pity ID to increase |
 ```yml
-# Example use: Increase chances of certain drops
+# Example use: `CommonDrop` increases the chance of `rareDrop` by 0.01 every time it drops.
 - mm:commonDrop{pity=0.01}
 - mm:rareDrop 0.01+<player.pity>
-
+# Coal drops increase the pity with the id of `ores` by 0.01. 
 - coal{pity=0.01 <id=ores>}
 - diamond 0.01+<player.pity.ores>
 ```
 
 ## Sound
-Sends a [Minecraft sound](https://minecraft.fandom.com/wiki/Sounds.json#List) to the player
+Sends a [Minecraft sound](https://minecraft.fandom.com/wiki/Sounds.json#List "Minecraft Sound List") to the player
 | Attribute | Default | Description |
 | ------- | ----- | ------------- |
 | volume| 1 | The volume of the sound. Accepts ranges from 0.1 to 2 |
@@ -386,7 +386,7 @@ Checks if the player did the killing hit to the mob
 ```
 
 ## MythicMobs Condition
-Checks a condition from [MythicMobs](https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions)
+Checks a condition from [MythicMobs](https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions "MythicMob's Conditions Wiki Page)
 | Attribute | Default | Description |
 | ------- | ----- | ------------- |
 | Eval | Player | If the Mob or Player should be the one evaluated |
