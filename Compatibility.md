@@ -35,20 +35,20 @@ Skills:
 ```
 
 ### Using MythicMobs Skills in PandeLoot
-See [the flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#mythicmobs-skill)
+See [the `Mythicmobs-Skill` flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#mythicmobs-skill "Mythicmobs Skill Flag")
 
 ### Using MythicMobs Conditions in PandeLoot
-See [the flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#mythicmobs-condition)
+See [the `MythicMobs-Condition` flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#mythicmobs-condition "MythicMobs Condition Flag")
 
 ### Using MythicMobs DropTables
-To call a MythicMobs DropTable from PandeLoot you have to use ``droptable``|``dt`` as reward origin, and internal DropTable name as reward name
+To call a MythicMobs DropTable from PandeLoot you have to use ``droptable``|``dt`` as reward origin, and the internal DropTable name as reward name
 ```yml
 - droptable:KingRewards
 ```
 
 # MMOItems
 ### Using MMOItems Items
-To call a MMOItems Mobs item from PandeLoot you have to use ``mmoitems``|``mi`` as reward origin, the MMOItem name as the reward name, and the ``type`` option to specify the type of the item.
+To call a MMOItems Mobs item from PandeLoot you have to use ``mmoitems``|``mi`` as reward origin, the MMOItem name as the reward name, and the ``type`` flag to specify the type of the item.
 ```yml
 # List of examples:
 - mmoitems:PLATEMAIL_CHESTPIECE{type=ARMOR}
@@ -64,7 +64,7 @@ Settings:
 ```
 
 # DiscordSRV
-See [the flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#discord)
+See [the `Discord` flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#discord "Discord Flag")
 
-# Economy
-See [the flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#economy)
+# Economy/Vault
+See [the `Economy` flag page](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#economy "Economy Flag")
