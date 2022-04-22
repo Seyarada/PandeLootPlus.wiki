@@ -254,7 +254,7 @@ Applies an explosion-like velocity to the item
 | type | Spread | Chances how the explosion looks |
 | offset <spread only> | 0.2 | How strong the item is thrown |
 | height <spread only> | 0.6 | The height of the throw |
-| radius <circular|radial only> | 3 | Max radius for the item to land in |
+| radius |<circular/radial only> | 3 | Max radius for the item to land in |
 
 Type Options:
 * Spread ( Throws drops in a square shape )
