@@ -12,7 +12,7 @@ A fully formed syntax would look like this:
 * ``value``: A flag value is assigned by simply adding a ``=`` character then the value
 * ``attribute``: Attributes are written like flags inside flags, but they must be between angle brackets ``<...>``
 * ``amount``: It will take any value after the item/brackets bigger or equal to 1 as the amount
-* ``chance``: It will take any value after the item/brackets smaller than 1 as the chance
+* ``chance``: It will take any value after the item/brackets smaller than 1 as the chance. Chance should **never** be 1. If you want a drop to be guaranteed, don't specify this parameter.
 
 ### Building a complex drop from the ground up
 The goal is going to create a glowing gold coin which will give money and dissapear when you walk over it
