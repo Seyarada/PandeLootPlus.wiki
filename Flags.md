@@ -386,7 +386,7 @@ Checks if the player did the killing hit to the mob
 ```
 
 ## MythicMobs Condition
-Checks a condition from mythicmobs
+Checks a condition from [MythicMobs](https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions)
 | Attribute | Default | Description |
 | ------- | ----- | ------------- |
 | Eval | Player | If the Mob or Player should be the one evaluated |
