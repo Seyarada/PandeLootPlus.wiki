@@ -154,9 +154,16 @@ Using this causes the internal placeholder <player.pity>|<player.pity.id> to inc
 
 ## Sound
 Sends a sound to the player
+| Attribute | Default | Description |
+| ------- | ----- | ------------- |
+| volume| 1 | The volume of the sound. Accepts ranges from 0.1 to 2 |
+| pitch | 1 | The pitch of the sound. Accepts ranges from 0.1 to 2|
+
 ```yml
-# Example use: Send a sound to the playing when they got a rare drop
+# Example use: Send a sound to the player when they got a rare drop
 - diamond{sound=ui.toast.challenge_complete}
+# Play a loud level up sound with a low pitch.
+- diamond{sound=entity.player.levelup <volume=2;pitch=0.1>}
 ```
 
 ## Title
