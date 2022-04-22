@@ -236,7 +236,7 @@ Gives the item directly to the player instead of dropping it to the ground
 
 # Entity Flags
 ## Beam Flag
-Creates a beam of particles above the item, like borderlands' drops
+Creates a beam of particles above the item, like borderlands' drops. Affected by the `Color` flag
 ```yml
 # Example use: Make rare drops more noticeable
 # The value determines how high the beam is
@@ -244,7 +244,7 @@ Creates a beam of particles above the item, like borderlands' drops
 ```
 
 ## Color Flag
-Sets the color of the item's glow and/or beam.
+Sets the color of the item's glow and/or beam. Uses [Bukkit](https://htmlcolorcodes.com/bukkit-color-codes/) color **names** not codes
 | Special Values | Description |
 | ------- | ------------- |
 | RANDOM | Gives the item a random color |
@@ -351,7 +351,7 @@ The probability to drop this item, can accept math operation and placeholders. T
 ```
 
 ## Damage
-When in a fight, the damage the player has to do to recieve the item, accepts percentages (``%``) and ranged values (``1to2``)
+When in a fight, the damage the player has to do to receive the item, accepts percentages (``%``) and ranged values (``1to2``)
 ```yml
 # Example use: Player needs to do 50 damage to receive the item
 - diamond{damage=50}
