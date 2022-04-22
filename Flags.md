@@ -111,7 +111,7 @@ Takes the specified amount of the item in the player's hand
 ```
 
 ## Economy
-Uses Vault to give/take money, may also act as a condition for balance checking
+Uses [Vault](https://www.spigotmc.org/resources/vault.34315/ "Vault's Spigot Page") to give/take money, may also act as a condition for balance checking
 | Attribute | Default | Description |
 | ------- | ----- | ------------- |
 | Give | - | Gives money to the player |
@@ -125,16 +125,16 @@ Uses Vault to give/take money, may also act as a condition for balance checking
 ```
 
 ## Experience
-Gives experience points to the playaer
+Gives experience points to the player
 ```yml
-# Example use: Gives experience to a player which got a rare drop
+# Example use: Gives experience to a player who got a rare drop
 - diamond{experience=10}
 ```
 
 ## Message
 Sends a message to the player
 ```yml
-# Example use: Show a message to the playing saying they got a rare drop
+# Example use: Show a message to the player saying they got a rare drop
 - diamond{message=You found a rare drop!}
 ```
 
@@ -153,7 +153,7 @@ Using this causes the internal placeholder <player.pity>|<player.pity.id> to inc
 ```
 
 ## Sound
-Sends a sound to the player
+Sends a [Minecraft sound](https://minecraft.fandom.com/wiki/Sounds.json#List) to the player
 | Attribute | Default | Description |
 | ------- | ----- | ------------- |
 | volume| 1 | The volume of the sound. Accepts ranges from 0.1 to 2 |
@@ -236,7 +236,7 @@ Gives the item directly to the player instead of dropping it to the ground
 
 # Entity Flags
 ## Beam Flag
-Creates a beam of particles above the item, like borderlands' drops. Affected by the `Color` flag
+Creates a beam of particles above the item, like borderlands' drops. Affected by the [`Color`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#color-flag "Color Flag") flag
 ```yml
 # Example use: Make rare drops more noticeable
 # The value determines how high the beam is
@@ -244,7 +244,7 @@ Creates a beam of particles above the item, like borderlands' drops. Affected by
 ```
 
 ## Color Flag
-Sets the color of the item's glow and/or beam. Uses [Bukkit](https://htmlcolorcodes.com/bukkit-color-codes/) color **names** not codes
+Sets the color of the item's glow and/or beam. Uses [Bukkit](https://htmlcolorcodes.com/bukkit-color-codes/ "Bukkit's Color Codes and Names") color **names** not codes
 | Special Values | Description |
 | ------- | ------------- |
 | RANDOM | Gives the item a random color |
@@ -297,7 +297,7 @@ Type Options:
 ```
 
 ## Glow
-If the entity should glow, you can specify the color with the `Color` flag.
+If the entity should glow, you can specify the color with the [`Color`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#color-flag "Color Flag") flag.
 ```yml
 # Example use: Make items for visible
 - diamond{glow=true;color=BLUE}
