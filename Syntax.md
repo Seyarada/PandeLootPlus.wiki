@@ -49,6 +49,14 @@ LootBag:
 * Includes everything from the LootTable
 * ``Material``: The item material
 * ``Display``: The item display
-* ``Lore``: The item lore
+* ``Lore``: The item lore.
+
+```yml
+#Has to be formatted like this. If you have a `'`, you must surround your lines with ` and double the `'`.
+Lore:
+- 'Your custom lore here!'
+- 'Here''s an example of lore with an apostrophe'
+```
+
 * ``Model``: The item model
 * ``Skull``: If the item is a player skull, the texture ID
