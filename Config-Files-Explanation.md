@@ -15,7 +15,18 @@
 In the events file you are able to specify whether flags apply to certain item related events
 
   * ``onBlockBreak``: Flags to apply when a player breaks a block
+  * ``onBlockBreakMMO``: Flags to apply when a player breaks a MMOItems/Core block
   * ``onPlayerItemDrop``: Flags to apply when a player drops an item
+
+Example:
+```yml
+onBlockBreak:
+  Enabled: true
+  Flags: '{glow=true;color=AQUA;visibility=player}'
+onPlayerItemDrop:
+  Enabled: true
+  Flags: '{glow=true;color=GREEN;visibility=player}'
+```
 
 # Flags
 Use a set of flags too often? Inside this file you can create a set of predefined flags which you can apply to drops with
