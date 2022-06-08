@@ -353,12 +353,14 @@ Causes the drop to be attracted/repelled from the player.The main attribute is t
 # Avoid using a high pull force values for negative numbers as it makes the item impossible to retrieve.
 - stone{magnet=-1<distance=10>
 ```
+
 ## Remove
 Removes the entity when the flag is called
 ```yml
 # Example use: Make an item which as on pick up effects but it's removed and won't go to the player inventory
 - mm:coin{onpickup=[economy=<give=5>;remove=true;message=You picked up a coin worth $5!]}
 ```
+
 
 ## Visibility
 Determines which players can see and pick up the item
@@ -432,7 +434,26 @@ Checks if the player has a certain permission
 # Example use: Only drop the item to VIP players
 - diamond{permission=player.rank.vip}
 ```
-
+## Skip
+Causes the item to skip over the set amount of lines. Useful for creating advanced loot tables where you might not want to reward players all the items. if they get certain rewards.
+> Simple use case
+```yml
+# Example use: Causes the loottable to skip 2 lines of its configuration when the diamond gets dropped.
+# Thus, the loottable will only drop the diamond and coal items.
+- diamond{skip=2}
+- emerald
+- gold_ingot
+- coal
+```
+> Advanced use case
+```yml
+# Causes the loottable to skip 2 lines of its configuration when the diamond gets dropped. Happens 50% of the time.
+# You can get a lot more creative with this flag than this simple example.
+- diamond{skip=2} 0.5
+- emerald
+- gold_ingot
+- coal
+```
 ## Top
 Checks if the player is in this position of the damage leaderboard, accepts ranged values (``1to2``)
 ```yml
