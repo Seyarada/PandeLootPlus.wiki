@@ -236,18 +236,22 @@ Gives the item directly to the player instead of dropping it to the ground
 - stone{toinventory=true}
 ```
 ## Void Protection
-If the item has fallen more than the specified amount, it will be teleported back to the origin and have gravity/velocity disabled. Prevents items from being lost to the void.
+If the item has fallen more than the specified amount, it will be teleported back to the origin and have gravity/velocity disabled. Prevents items from being lost to the void. Also has a frequency option that determines how often the item's fall distance gets checked.
 ```yml
 # Example use: Teleports the item after it has fallen 20 blocks
 - stone{voidprotection=20}
+# Checks every 20 ticks if the item has fallen 45 blocks.
+- stone{voidprotection=45 <frequency=20>}
 ```
 # Entity Flags
 ## Beam Flag
-Creates a beam of particles above the item, like borderlands' drops. Affected by the [`Color`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#color-flag "Color Flag") flag
+Creates a beam of particles above the item, like borderlands' drops. Affected by the [`Color`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#color-flag "Color Flag") flag. Has a frequency option that changes the rainbow speed.
 ```yml
 # Example use: Make rare drops more noticeable
 # The value determines how high the beam is
 - diamond{beam=1;color=BLUE}
+# Creates a rainbow beam with a high color change rate.
+- diamond{beam=10;color=RAINBOW <frequency=1>}
 ```
 
 ## Color Flag
@@ -259,6 +263,8 @@ Sets the color of the item's glow and/or beam. Uses [Bukkit](https://htmlcolorco
 ```yml
 # Example use: Make items more ✨fancy✨
 - diamond{glow=true;color=BLUE}
+# Creates an item with a rainbow glow that changes at a high rate.
+- diamond{glow=true;color=RAINBOW <frequency=1>}
 ```
 
 ## Explode
@@ -304,10 +310,12 @@ Type Options:
 ```
 
 ## Glow
-If the entity should glow, you can specify the color with the [`Color`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#color-flag "Color Flag") flag.
+If the entity should glow, you can specify the color with the [`Color`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#color-flag "Color Flag") flag. Also has a frequency option that changes the amount of particles appear in the trail.
 ```yml
 # Example use: Make items for visible
 - diamond{glow=true;color=BLUE}
+# Creates an item that has a high amount of particles
+- diamond{glow=true;color=RED <frequency=1>}
 ```
 
 ## Hologram
