@@ -233,7 +233,12 @@ Gives the item directly to the player instead of dropping it to the ground
 # Example use: Give low tier items to the player
 - stone{toinventory=true}
 ```
-
+## Void Protection
+If the item has fallen more than the specified amount, it will be teleported back to the origin and have gravity/velocity disabled. Prevents items from being lost to the void.
+```yml
+# Example use: Teleports the item after it has fallen 20 blocks
+- stone{voidprotection=20}
+```
 # Entity Flags
 ## Beam Flag
 Creates a beam of particles above the item, like borderlands' drops. Affected by the [`Color`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#color-flag "Color Flag") flag
