@@ -214,10 +214,12 @@ Prevents the item from being picked up by players
 ```
 
 ## Roll Bag
-Will make the dropped lootbag item loop trough the contents of the table, on right click, it will stop and the present item will be the pickupable one
+Will make the dropped lootbag item loop trough the contents of the table, on right click, it will stop and the current item will be the pickupable one. This flag works best with the [`PreventPickup`](https://github.com/Seyarada/PandeLootPlus/wiki/Flags#prevent-pick-up) flag. You can also specify the frequency that determines how fast it rolls in ticks.
 ```yml
-# Example use: Create a lootbag that can only be opened while on the ground
-- lootbag:specialBag{preventpickup=true}
+# Example use: Create a lootbag that can be rolled on the floor.
+- lootbag:specialBag{preventpickup=true;rollbag=true}
+# Creates a lootbag that rolls every 5 ticks.
+- lootbag:FastBag{preventpickup=true;rollbag=true <frequency=5>
 ```
 
 ## Stackable
