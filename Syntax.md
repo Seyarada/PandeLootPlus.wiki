@@ -6,8 +6,8 @@ A fully formed syntax would look like this:
 
 ``- <origin>:<item>{flag1=value1;flag2=value2 <attribute1=otherValue>;ontrigger=[flag3=value3;...]} <amount>/<chance>``
 
-* ``origin``: The origin of the item, this may be ``mythicmobs``, ``mmoitems`` or any other dependency, by default the origin is ``minecraft``
-* ``item``: The material/id of the item
+* **DEPRECATED** As of build 44, origin is no longer required. Kept here solely for users that use older versions. ``origin``: The origin of the item, this may be ``mythicmobs``, ``mmoitems`` or any other dependency, by default the origin is ``minecraft``
+* ``item``: The material/id of the item. In the case of an MMOItem or MythicMob Item, the `item` is the item's ID.
 * ``flag``: All flags must be between brackets ``{...}``, and they are separated by the ``;`` character
 * ``value``: A flag value is assigned by simply adding a ``=`` character then the value
 * ``attribute``: Attributes are written like flags inside flags, but they must be between angle brackets ``<...>``
@@ -15,23 +15,23 @@ A fully formed syntax would look like this:
 * ``chance``: It will take any value after the item/brackets smaller than 1 as the chance. Chance should **never** be 1. If you want a drop to be guaranteed, don't specify this parameter.
 
 ### Building a complex drop from the ground up
-The goal is going to create a glowing gold coin which will give money and dissapear when you walk over it
+The goal is going to create a glowing gold coin which will give money and disappear when you walk over it
 
 First we fill the origin and item, this drop is going to be from mythicmobs so I'll use that as my origin
 ```yml
-- mythicmobs:GoldCoin
+- GoldCoin
 ```
 Now to make it glow yellow
 ```yml
-- mythicmobs:GoldCoin{glow=true;color=YELLOW}
+- GoldCoin{glow=true;color=YELLOW}
 ```
 To add some spice to it I'm going to make it create particles when it lands using a mythicmobs skill
 ```yml
-- mythicmobs:GoldCoin{glow=true;color=YELLOW;onland=[skill=GoldCoin_Land]}
+- GoldCoin{glow=true;color=YELLOW;onland=[skill=GoldCoin_Land]}
 ```
 For the final part of giving money and dissapearing that's going to use the economy and remove flag on the pickup trigger
 ```yml
-- mythicmobs:GoldCoin{glow=true;color=YELLOW;onland=[skill=GoldCoin_Land];onpickup=[economy=<give=5>;remove=true]}
+- GoldCoin{glow=true;color=YELLOW;onland=[skill=GoldCoin_Land];onpickup=[economy=<give=5>;remove=true]}
 ```
 And that's it! Hope it isn't too hard 📦
 
@@ -47,8 +47,8 @@ LootTable:
 
 LootBag:
 * Includes everything from the LootTable
-* ``Material``: The item material
-* ``Display``: The item display
+* ``Material``: The item material. If you're using custom models, the item type here must match the material specified within your resource pack.
+* ``Display``: The item display.
 * ``Lore``: The item lore.
 
 ```yml
@@ -58,5 +58,5 @@ Lore:
 - 'Here''s an example of lore with an apostrophe'
 ```
 
-* ``Model``: The item model
+* ``Model``: The item's custom model data. The number here must be the same as the one you've assigned to the material in your resource pack.
 * ``Skull``: If the item is a player skull, the texture ID
