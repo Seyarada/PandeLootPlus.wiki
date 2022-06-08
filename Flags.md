@@ -336,7 +336,23 @@ A comma (``,``) can be used to split the hologram in multiple lines in case spec
 - mm:amazingBow{hologram=full}
 - diamond{hologram=Some custom lore, wow!}
 ```
+## Magnet
 
+Causes the drop to be attracted/repelled from the player.The main attribute is the pull force. Higher numbers increase the item's velocity and negative numbers cause it to be repelled from the player. Recommended values are 1-4.
+
+| Attribute | Default | Description |
+| ------- | ----- | ------------- |
+| delay | 40 | How many ticks to wait before the items start being pulled/repelled |
+| distance| 16 | How close the player must be for the pull to take effect |
+| frequency| 1 | How often the pull updated in ticks |
+
+```yml
+#Example use: An item that gets pulled towards the player once they're within 5 blocks of the item
+- stone{magnet=4<distance=5>
+# An item that gets repelled from the player when they're 10 blocks from the item. 
+# Avoid using a high pull force values for negative numbers as it makes the item impossible to retrieve.
+- stone{magnet=-1<distance=10>
+```
 ## Remove
 Removes the entity when the flag is called
 ```yml
