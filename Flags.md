@@ -260,6 +260,7 @@ Sets the color of the item's glow and/or beam. Uses [Bukkit](https://htmlcolorco
 | ------- | ------------- |
 | RANDOM | Gives the item a random color |
 | RAINBOW | Gives the item rainbow colors loop |
+| DISPLAY or MATCH | Makes the item inherit the color from the item custom name |
 ```yml
 # Example use: Make items more ✨fancy✨
 - diamond{glow=true;color=BLUE}
